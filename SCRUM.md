@@ -39,3 +39,4 @@ Scrum’s iterative and incremental approach allows teams to be highly adaptive,
 Scrum is particularly well-suited to VUCA environments (Volatility, Uncertainty, Complexity, and Ambiguity) because of its flexibility and focus on continuous improvement. Teams can respond to changes in the market, customer needs, or project scope without derailing the entire process.
 
 In summary, Scrum is an agile framework that emphasizes teamwork, iterative development, and continuous improvement. Its clear roles, regular feedback loops, and structured processes make it a powerful tool for managing complex projects where requirements can evolve over time.
+info:https://cuboid-pencil-768.notion.site/SCRUM-12eed1c139a680d694cfe858c85bf6bf
