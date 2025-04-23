@@ -33,3 +33,6 @@ The KISS principle (Keep It Simple, Stupid) emphasizes simplicity in design and 
 CI/CD (Continuous Integration/Continuous Deployment) supports Agile by enabling continuous code integration and immediate deployment of new changes, ensuring the rapid and consistent delivery of value to users.
 
 In conclusion, Agile principles are designed to increase flexibility, efficiency, and collaboration in development processes, making them ideal for handling the challenges of the VUCA world.
+info:https://cuboid-pencil-768.notion.site/12-Agile-P-him-tted-12eed1c139a6808e8877eff01d34e6eb?pvs=4
+
+
