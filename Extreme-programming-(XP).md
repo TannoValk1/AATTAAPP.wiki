@@ -34,5 +34,18 @@ Programmers must listen to what the customers need the system to do, what "busin
 Designing
 From the point of view of simplicity, of course one could say that system development doesn't need more than coding, testing and listening. If those activities are performed well, the result should always be a system that works. In practice, this will not work. One can come a long way without designing but at a given time one will get stuck. The system becomes too complex and the dependencies within the system cease to be clear. One can avoid this by creating a design structure that organizes the logic in the system. Good design will avoid many dependencies within a system; this means that changing one part of the system will not affect other parts of the system.
 
+Rules
+Here are some of the rules (incomplete):
+Coding
+The customer is always available
+Code the unit test first
+Only one pair integrates code at a time
+Leave optimization until last
+No overtime
+Testing
+All code must have unit tests
+All code must pass all unit tests before it can be released.
+When a bug is found, tests are created before the bug is addressed (a bug is not an error in logic; it is a test that was not written)
+Acceptance tests are run often and the results are published
 Info:
 https://en.wikipedia.org/wiki/Extreme_programming
