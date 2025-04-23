@@ -43,3 +43,4 @@ There is a need to get a product to the market early.
 A new technology is being used
 Resources with needed skill set are not available
 There are some high risk features and goals.
+info:https://cuboid-pencil-768.notion.site/Iteratiivne-mudel-Inkrementaalne-mudel-inglise-keeles-1d0ed1c139a680a68e84e16fb4973619?pvs=4
