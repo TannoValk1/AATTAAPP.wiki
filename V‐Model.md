@@ -61,3 +61,4 @@ Adapting to complex, fast-changing technologies while maintaining core principle
 * No support for iteration or concurrent events.
 ## Conclusion
 The V-Model is a structured SDLC framework, ideal for projects with clear requirements and rigorous testing needs.
+Source:https://www.geeksforgeeks.org/software-engineering-sdlc-v-model/
