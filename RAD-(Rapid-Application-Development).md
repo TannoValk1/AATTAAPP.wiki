@@ -9,6 +9,7 @@ The RAD model emphasizes quick, iterative development cycles, delivering working
 * Prototype-driven development.
 ## What is RAD Model in Software Engineering?
 Proposed by IBM in the 1980s, RAD is an incremental process model with a short development cycle (60-90 days). It requires well-understood requirements and uses component-based construction.
+![image](https://github.com/user-attachments/assets/a86c3242-eab6-4e61-88b5-3c04d3bb1266)
 ### Phases of RAD:
 **Requirements Planning** – Elicitation via brainstorming, FAST, etc.
 **User Description** – Prototyping & feedback validation.
