@@ -2,6 +2,7 @@
 The SDLC V-Model is a type of Software Development Life Cycle (SDLC) that extends the Traditional Software Development Model. It forms a "V" structure, integrating testing and validation alongside each development phase.
 ## What is SDLC V-Model?
 The V-Model aligns development phases with corresponding testing phases, represented in a "V" shape. It progresses from Requirements Gathering to Design, Implementation, Testing, and Maintenance.
+![image](https://github.com/user-attachments/assets/b34771ef-ba74-4b50-a47d-6f974cad09b9)
 ## Phases of SDLC V-Model
 The V-Model includes Verification (left leg) and Validation (right leg) phases.
 ## V-Model Verification Phases
