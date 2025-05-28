@@ -2,6 +2,7 @@
 ## RAD
 ![RAD](https://github.com/user-attachments/assets/88a82441-e7e5-4f6f-8ebe-5ead15e92156)
 ## V-Model
+![{1DF3F464-C51B-4BD8-871A-1A92E5A8A00F}](https://github.com/user-attachments/assets/7d1319d8-42cd-47bd-a146-4954ab900c7b)
 ## Otsus ja põhjendus
 Kiire MVP Kool vajab töötavat lahendust kiiresti (mitte kuude planeerimist). RAD võimaldab juba esimest prototüüpi näidata mõne nädalaga.
 Paindlikkus muudatustele Õpetajate vajadused võivad muutuda (nt uus väljade lisamine). RAD-i iteratiivsus lubab seda lihtsalt kohandada.
